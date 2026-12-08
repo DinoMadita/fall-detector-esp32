@@ -1,0 +1,4 @@
+FallDetector_Secure/Secrets.h
+gateway_config.json
+deliveries-*.sqlite3*
+__pycache__/
